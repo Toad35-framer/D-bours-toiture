@@ -2,7 +2,7 @@
 
 Outil en ligne pour couvreurs : tracer les toitures d’une maison sur son plan, obtenir le raccord de comble en 3D, puis sortir le quantitatif et le débours de la sous-toiture et de la couverture en ardoise naturelle.
 
-**Utiliser l’outil :** https://toad35-framer.github.io/outils-bois/debours-toiture/
+**Utiliser l’outil :** [https://toad35-framer.github.io/outils-bois/debours-toiture/](https://toad35-framer.github.io/D-bours-toiture/)
 
 ## Ce que fait l’outil
 
